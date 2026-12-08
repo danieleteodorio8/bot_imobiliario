@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173b34" />
+    <title>Ativar bot | Imobiliária Horizonte</title>
+    <meta name="description" content="Configuração segura do webhook do bot da Imobiliária Horizonte no Telegram." />
+    <link rel="icon" type="image/svg+xml" href="/project-mark.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="brand">
+        <img src="/project-mark.svg" width="48" height="48" alt="" />
+        <div>
+          <p class="eyebrow">IMOBILIÁRIA HORIZONTE · RESIDENCIAL AURORA VERDE</p>
+          <h1>Ativar o bot do Telegram</h1>
+        </div>
+      </header>
+
+      <section class="card" aria-labelledby="setup-title">
+        <div class="step">CONFIGURAÇÃO INICIAL</div>
+        <h2 id="setup-title">Conecte o atendimento</h2>
+        <p class="intro">Esta etapa registra o endereço publicado do bot no Telegram. O token do BotFather não aparece nesta página nem é solicitado aqui.</p>
+
+        <ol class="steps">
+          <li>Abra esta página pelo endereço HTTPS publicado do projeto.</li>
+          <li>Informe a senha administrativa que você salvou no formulário seguro.</li>
+          <li>Depois da confirmação, abra o bot no Telegram e envie <code>/start</code>.</li>
+        </ol>
+
+        <form id="setup-form">
+          <label for="setup-password">Senha administrativa</label>
+          <input id="setup-password" name="password" type="password" autocomplete="current-password" required minlength="12" placeholder="Digite a senha salva com segurança" />
+          <button id="setup-button" type="submit">Ativar webhook</button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <footer>
+        <span>Respostas baseadas no material do Residencial Aurora Verde.</span>
+        <span>Valores e previsão de entrega devem ser confirmados com um corretor.</span>
+      </footer>
+    </main>
+  </body>
+</html>

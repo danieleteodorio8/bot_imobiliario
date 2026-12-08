@@ -1,0 +1,17 @@
+{
+  "name": "bot-imobiliario-demo",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.9.2",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "start:polling": "node --env-file-if-exists=.env scripts/start-polling.js",
+    "test": "node --test"
+  }
+}
+
+
